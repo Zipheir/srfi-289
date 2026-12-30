@@ -444,7 +444,7 @@ SPDX-License-Identifier: MIT
     <pre class="example"><code>(let ((s (set (make-equal-comparator) 1 2 3)))
   (set-&gt;list (set-adjoin! s 4)))</code></pre>
 
-    <p>In other words, the user of a linear-update procedures should
+    <p>In other words, the user of a linear-update procedure should
       write in a functional style, but should additionally make sure
       that there are no “live” references to the value that the
       procedure is allowed to mutate when the procedure is called.</p>
